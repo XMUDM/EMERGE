@@ -26,11 +26,10 @@ Each dataset lives in its own subfolder, as referenced in `run.sh`:
 Data/
 ├── HLN/                                # 10x: human lymph node (RNA + ADT)
 ├── MISAR_seq_mouse_E15_brain/          # MISAR: RNA + ATAC
-├── MISAR_E18.5_mouse_brain/            # MISAR: RNA + ATAC
-├── Mouse_Spleen/                       # SPOTS: RNA + ADT
 ├── Mouse_Thymus/                       # Stereo-CITE-seq: RNA + ADT
-├── Dataset8_Mouse_Brain_H3K4me3/       # Spatial-epigenome-transcriptome: RNA + H3K4me3
-├── Dataset9_Mouse_Brain_H3K27ac/       # Spatial-epigenome-transcriptome: RNA + H3K27ac
+├── Visium_MALDI_Mouse_Brain_SectionA/  # Visium-MALDI: RNA + metabolism
+├── Visium_MALDI_Mouse_Brain_SectionB/  # Visium-MALDI: RNA + metabolism
+├── Visium_MALDI_Mouse_Brain_SectionC/  # Visium-MALDI: RNA + metabolism
 └── Dataset10_Mouse_Brain_H3K27me3/     # Spatial-epigenome-transcriptome: RNA + H3K27me3
 ```
 
